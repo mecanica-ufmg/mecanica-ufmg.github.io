@@ -135,8 +135,9 @@ a{color:inherit}
    <ul class="pts">
     <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><path d="M12 28 L20 20 L26 25 L33 15" fill="none" stroke="var(--field)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Aula todo dia</b><p>Um semestre de conteúdo em cinco semanas. O assunto de ontem ainda está fresco quando o de hoje chega. Cada uma das 20 aulas é 5% do conteúdo, então vale não perder nenhuma.</p></div></li>
     <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><circle cx="22" cy="22" r="10" fill="none" stroke="var(--field)" stroke-width="3"/><path d="M22 16 V22 L26 25" fill="none" stroke="var(--field)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Monitoria antes de cada aula</b><p>Das 9h00 às 9h30, meia hora para tirar dúvidas de exercícios antes da aula de conteúdo, a partir de 5 de janeiro.</p></div></li>
-    <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><path d="M15 14 H29 M15 21 H29 M15 28 H23" stroke="var(--field)" stroke-width="3" stroke-linecap="round"/><path d="M26 28 L28 30 L32 25" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Uma lista de exercícios por semana</b><p>Cinco listas, uma por semana, para guiar o estudo e preparar cada prova.</p></div></li>
-    <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--ctint)"/><path d="M15 12 V32 M15 13 H30 L26 18 L30 23 H15" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Três provas de 35 pontos</b><p>O mesmo conteúdo por prova do curso regular, com 5 pontos extras distribuídos nas provas.</p></div></li>
+    <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><path d="M15 14 H29 M15 21 H29 M15 28 H23" stroke="var(--field)" stroke-width="3" stroke-linecap="round"/><path d="M26 28 L28 30 L32 25" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Uma lista de exercícios por semana</b><p>Cinco listas, uma por semana, para guiar o estudo e preparar cada prova. Cada lista vale +1 ponto extra, um pequeno incentivo para você fazer todas!</p></div></li>
+    <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="var(--ctint)"/><path d="M15 12 V32 M15 13 H30 L26 18 L30 23 H15" fill="none" stroke="var(--coral)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Três provas de 35 pontos</b><p>O mesmo conteúdo por prova do curso regular. As três provas somam 105 pontos!</p></div></li>
+    <li><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" style="fill:light-dark(#e3f5e9,#16301f)"/><path d="M14 22 H30 M22 14 V30" stroke="#1f9d55" stroke-width="3.2" stroke-linecap="round"/></svg><div><b>Nota total de 110 pontos</b><p>105 nas provas e 5 nas listas. A nota final satura em 100.</p></div></li>
    </ul>
   </div>
   <div class="tips">
@@ -204,6 +205,11 @@ a{color:inherit}
 .dates b{color:var(--ink)}
 .intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 32px;margin-bottom:20px}
 .intro p{margin:0;color:var(--mut)}
+.book{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;margin:0 0 20px;padding:14px 18px;border:1px solid var(--line);border-radius:12px}
+.book svg{width:44px;height:44px}
+.book p{margin:0;font-size:15px;color:var(--mut)}
+.book b{color:var(--ink)}
+.book a{color:var(--ink);font-weight:600;text-decoration-color:var(--coral);text-underline-offset:3px}
 @media(max-width:700px){.wkrow{grid-template-columns:1fr}.ls li{grid-template-columns:max-content minmax(0,1fr);padding:8px 6px}.ls .c{grid-column:2}}
 </style>
 <section class="band" id="cronograma">
@@ -211,6 +217,8 @@ a{color:inherit}
   <div class="intro">
    <h2>Cronograma de aulas</h2>
    <p>Aulas das <span class="nw">9h30 às 11h30</span>, com monitoria de exercícios das <span class="nw">9h00 às 9h30</span>.</p>
+  </div>
+  <div class="book"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><path d="M12 14 Q17 12 22 15 Q27 12 32 14 V31 Q27 29 22 32 Q17 29 12 31 Z M22 15 V32" fill="none" stroke="var(--field)" stroke-width="2.6" stroke-linejoin="round"/></svg><p><b>Livro-texto:</b> <i>Física Básica: Mecânica</i>, de Alaor Chaves e J. F. Sampaio.<br>Os capítulos indicados no cronograma e nas provas são deste livro, disponível na Biblioteca da UFMG em <a href="https://catalogobiblioteca.ufmg.br/acervo/419660">versão impressa</a> e <a href="https://catalogobiblioteca.ufmg.br/acervo/5107765">em PDF</a>.</p>
   </div>
   <div class="sched" id="sc"></div>
  </div>
@@ -225,10 +233,16 @@ a{color:inherit}
 .card .v{font-weight:800;color:var(--coral);font-size:24px;white-space:nowrap}
 .card .w{font-weight:700}
 .card p{margin:0;color:var(--mut)}
-.plus{display:flex;align-items:center;gap:20px;margin-top:20px;background:var(--coral);color:#fff;border-radius:14px;padding:18px 24px}
-.plus b{font-size:clamp(44px,6vw,64px);font-weight:800;line-height:1;letter-spacing:-.03em;white-space:nowrap}
-.plus p{margin:0;font-size:17px;max-width:52ch}
-.plus strong{font-size:20px;display:block}
+.plus{margin-top:20px;background:var(--coral);color:#fff;border-radius:14px;padding:20px 24px}
+.eq{display:grid;grid-template-columns:auto auto auto auto auto;justify-content:start;align-items:end;gap:4px clamp(12px,3vw,28px)}
+.eq .t{display:flex;flex-direction:column}
+.eq .u{font-size:.4em;font-weight:700;letter-spacing:0;margin-left:.3em}
+.eq b{font-size:clamp(38px,6vw,60px);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.eq small{font-size:15px;font-weight:600;margin-top:6px;line-height:1.25;max-width:7.5em}
+.eq{align-items:start}
+.eq .op{font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1;padding-top:4px;opacity:.85}
+.plus .sat{margin:16px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.45);font-size:16px;max-width:none}
+.plus .sat b{font-weight:800}
 .extra{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:16px;margin-top:20px}
 .extra div{padding:14px 18px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--coral) 60%,transparent)}
 .extra p{margin:2px 0 0;color:var(--mut)}
@@ -244,9 +258,9 @@ a{color:inherit}
    <div class="card"><div class="n"><h3>Prova 2</h3><span class="v">35 pts</span></div><span class="w">Sexta, 22 de janeiro · <span class="nw">9h30–11h30</span></span><p>Capítulos 7 a 9: trabalho e energia, conservação do momento e colisões.</p></div>
    <div class="card"><div class="n"><h3>Prova 3</h3><span class="v">35 pts</span></div><span class="w">Quarta, 3 de fevereiro · <span class="nw">9h30–11h30</span></span><p>Capítulo 10: rotação, torque, momento angular e equilíbrio de corpos rígidos.</p></div>
   </div>
-  <div class="plus"><b>+5</b><p><strong>pontos extras distribuídos nas provas.</strong> As três provas somam 105 pontos: os 100 do curso e mais 5 de bônus.</p></div>
+  <div class="plus"><div class="eq"><span class="t"><b>105</b><small>nas provas</small></span><span class="op">+</span><span class="t"><b>5</b><small>nas listas</small></span><span class="op">=</span><span class="t"><b>110<span class="u">pontos</span></b><small>no total</small></span></div><p class="sat">Três provas de 35 pontos e +1 ponto por lista semanal. <b>A nota final satura em 100.</b></p></div>
   <div class="extra">
-   <div><b>Prova substitutiva</b> · quinta, 4 de fevereiro<p>Todo o conteúdo do curso: capítulos 3 a 10.</p></div>
+   <div><b>Prova substitutiva</b> · quinta, 4 de fevereiro<p>Substitui a pior nota entre as três provas. Todo o conteúdo do curso: capítulos 3 a 10.</p></div>
    <div><b>Exame especial</b> · sexta, 5 de fevereiro<p>Todo o conteúdo do curso: capítulos 3 a 10.</p></div>
   </div>
  </div>
@@ -288,7 +302,7 @@ const W=[
 {n:2,d:"11 a 15 de janeiro",t:"Trabalho e energia",s:"Energia",pv:"Prova 1",a:[["Seg","11/01","Leis de Newton","6"],["Ter","12/01","Prova 1","3 a 6","35 pontos",1],["Qua","13/01","Trabalho e energia","7"],["Qui","14/01","Trabalho e energia","7"],["Sex","15/01","Trabalho e energia","7"]]},
 {n:3,d:"18 a 22 de janeiro",t:"Momento linear, centro de massa e colisões",s:"Momento",pv:"Prova 2",a:[["Seg","18/01","Conservação do momento","8"],["Ter","19/01","Conservação do momento","8"],["Qua","20/01","Colisões","9"],["Qui","21/01","Colisões","9"],["Sex","22/01","Prova 2","7 a 9","35 pontos",1]]},
 {n:4,d:"25 a 29 de janeiro",t:"Rotação de corpos rígidos",s:"Rotação",a:[["Seg","25/01","Rotação de corpos rígidos","10"],["Ter","26/01","Rotação de corpos rígidos","10"],["Qua","27/01","Rotação de corpos rígidos","10"],["Qui","28/01","Rotação de corpos rígidos","10"],["Sex","29/01","Rotação de corpos rígidos","10"]]},
-{n:5,d:"1 a 5 de fevereiro",t:"Momento angular e equilíbrio",s:"Mom. angular",pv:"Prova 3",a:[["Seg","01/02","Rotação de corpos rígidos","10"],["Ter","02/02","Rotação de corpos rígidos","10"],["Qua","03/02","Prova 3","10","35 pontos",1],["Qui","04/02","Prova substitutiva","3 a 10","",1],["Sex","05/02","Exame especial","3 a 10","Fim do curso",1]]}
+{n:5,d:"1 a 5 de fevereiro",t:"Momento angular e equilíbrio",s:"Mom. angular",pv:"Prova 3",a:[["Seg","01/02","Rotação de corpos rígidos","10"],["Ter","02/02","Rotação de corpos rígidos","10"],["Qua","03/02","Prova 3","10","35 pontos",1],["Qui","04/02","Prova substitutiva","3 a 10","Substitui a pior nota",1],["Sex","05/02","Exame especial","3 a 10","Fim do curso",1]]}
 ];
 document.getElementById('wk').innerHTML=W.map(w=>`<a href="#sem${w.n}"><i>${w.n}</i><span class="tx"><b>Semana ${w.n}</b><span>${w.t}</span></span>${w.pv?`<em>${w.pv}</em>`:''}</a>`).join('');
 document.getElementById('sc').innerHTML=W.map(w=>`<div class="wkrow" id="sem${w.n}"><div class="wkh"><b>Semana ${w.n}</b><h3>${w.t}</h3><span>${w.d}</span><i class="lst">Lista ${w.n} de exercícios</i></div><ul class="ls">${w.a.map(r=>`<li${r[5]?' class="p"':''}><span class="d">${r[0]} ${r[1]}</span><span class="t">${r[2]}${r[4]?`<span class="x">${r[4]}</span>`:''}</span><span class="c">${r[3]?(r[3].includes(' ')?'Caps. ':'Cap. ')+r[3]:''}</span></li>`).join('')}</ul></div>`).join('');
