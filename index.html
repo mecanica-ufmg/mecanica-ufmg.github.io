@@ -237,6 +237,8 @@ a{color:inherit}
 .eq{display:grid;grid-template-columns:auto auto auto auto auto;justify-content:start;align-items:end;gap:4px clamp(12px,3vw,28px)}
 .eq .t{display:flex;flex-direction:column}
 .eq .u{font-size:.4em;font-weight:700;letter-spacing:0;margin-left:.3em}
+.eq .m{display:none}
+@media(max-width:600px){.eq{gap:4px 10px}.eq .u{display:none}.eq .m{display:inline}.eq .t:not(:last-child) small{white-space:nowrap}}
 .eq b{font-size:clamp(38px,6vw,60px);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .eq small{font-size:15px;font-weight:600;margin-top:6px;line-height:1.25;max-width:7.5em}
 .eq{align-items:start}
@@ -258,7 +260,7 @@ a{color:inherit}
    <div class="card"><div class="n"><h3>Prova 2</h3><span class="v">35 pts</span></div><span class="w">Sexta, 22 de janeiro · <span class="nw">9h30–11h30</span></span><p>Capítulos 7 a 9: trabalho e energia, conservação do momento e colisões.</p></div>
    <div class="card"><div class="n"><h3>Prova 3</h3><span class="v">35 pts</span></div><span class="w">Quarta, 3 de fevereiro · <span class="nw">9h30–11h30</span></span><p>Capítulo 10: rotação, torque, momento angular e equilíbrio de corpos rígidos.</p></div>
   </div>
-  <div class="plus"><div class="eq"><span class="t"><b>105</b><small>nas provas</small></span><span class="op">+</span><span class="t"><b>5</b><small>nas listas</small></span><span class="op">=</span><span class="t"><b>110<span class="u">pontos</span></b><small>no total</small></span></div><p class="sat">Três provas de 35 pontos e +1 ponto por lista semanal. <b>A nota final satura em 100.</b></p></div>
+  <div class="plus"><div class="eq"><span class="t"><b>105</b><small>nas provas</small></span><span class="op">+</span><span class="t"><b>5</b><small>nas listas</small></span><span class="op">=</span><span class="t"><b>110<span class="u">pontos</span></b><small><span class="m">pontos </span>no total</small></span></div><p class="sat">Três provas de 35 pontos e +1 ponto por lista semanal. <b>A nota final satura em 100.</b></p></div>
   <div class="extra">
    <div><b>Prova substitutiva</b> · quinta, 4 de fevereiro<p>Substitui a pior nota entre as três provas. Todo o conteúdo do curso: capítulos 3 a 10.</p></div>
    <div><b>Exame especial</b> · sexta, 5 de fevereiro<p>Todo o conteúdo do curso: capítulos 3 a 10.</p></div>
