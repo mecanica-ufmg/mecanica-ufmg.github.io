@@ -60,6 +60,11 @@ a{color:inherit}
 .cap{font-size:13px;opacity:.85;margin:10px 0 0}
 .head p.ok{background:#fff;color:#121521;border-left:5px solid var(--coral);border-radius:8px;padding:10px 14px;font-size:16px;opacity:1}
 .head p.ok b{color:var(--coral)}
+.local{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;margin-top:22px;padding:14px 18px;background:#fff;color:#121521;border-radius:12px}
+.local svg{display:block;width:44px;height:44px}
+.local small{display:block;font-size:15px;font-weight:700;color:#575e70}
+.local b{display:block;font-size:clamp(22px,2.4vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.local span{display:block;font-size:17px;font-weight:600}
 @media(max-width:760px){.head{grid-template-columns:1fr}}
 @media(max-width:600px){.weeks{grid-template-columns:1fr}.weeks a{flex-direction:row;text-align:left;gap:12px;padding:9px 2px;border-radius:0;border-bottom:1px solid rgba(255,255,255,.18)}.weeks i{display:flex;flex:none;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--field);font-style:normal;font-weight:800;font-size:13px;align-items:center;justify-content:center}.weeks .tx{flex:1}.weeks .tx b{display:inline;font-size:15px}.weeks .tx b::after{content:" · "}.weeks .tx span{display:inline;font-size:15px}.weeks em{margin-top:0;flex:none}}
 </style>
@@ -72,6 +77,7 @@ a{color:inherit}
   <div class="head">
    <div>
     <h1>Curso intensivo de Fundamentos de Mecânica</h1>
+    <div class="local"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fff1ed"/><path d="M22 34 C16 27 13 23 13 19 A9 9 0 0 1 31 19 C31 23 28 27 22 34 Z" fill="none" stroke="#ff6a4d" stroke-width="3" stroke-linejoin="round"/><circle cx="22" cy="19" r="3" fill="#ff6a4d"/></svg><div><small>Local das aulas</small><b>CAD1, Auditório 2A</b><span>Quarto andar</span></div></div>
     <p>Curso de Verão 2027, de segunda a sexta, de 4 de janeiro a 5 de fevereiro: monitoria de exercícios às <span class="nw">9h00</span> e aula das <span class="nw">9h30 às 11h30</span>. Da cinemática à rotação de corpos rígidos, um passo por dia.</p>
     <p class="ok"><b>Aprovou, está liberado.</b> A aprovação no curso de verão já libera você para as disciplinas que têm Fundamentos de Mecânica como pré-requisito.</p>
    </div>
@@ -217,7 +223,7 @@ a{color:inherit}
  <div class="wrap">
   <div class="intro">
    <h2>Cronograma de aulas</h2>
-   <p>Aulas das <span class="nw">9h30 às 11h30</span>, com monitoria de exercícios das <span class="nw">9h00 às 9h30</span>.</p>
+   <p>Aulas das <span class="nw">9h30 às 11h30</span>, com monitoria de exercícios das <span class="nw">9h00 às 9h30</span>.<br>Local das aulas: <b style="color:var(--ink)">CAD1, Auditório 2A, quarto andar</b>.</p>
   </div>
   <div class="book"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="var(--tint)"/><path d="M12 14 Q17 12 22 15 Q27 12 32 14 V31 Q27 29 22 32 Q17 29 12 31 Z M22 15 V32" fill="none" stroke="var(--field)" stroke-width="2.6" stroke-linejoin="round"/></svg><p><b>Livro-texto:</b> <i>Física Básica: Mecânica</i>, de Alaor Chaves e J. F. Sampaio.<br>Os capítulos indicados no cronograma e nas provas são deste livro, disponível na Biblioteca da UFMG em <a href="https://catalogobiblioteca.ufmg.br/acervo/419660">versão impressa</a> e <a href="https://catalogobiblioteca.ufmg.br/acervo/5107765">em PDF</a>.</p>
   </div>
@@ -285,6 +291,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
  <div class="wrap">
   <div>
    <h2>Nos vemos na segunda, 4 de janeiro, às 9h30!</h2>
+   <p><b>CAD1, Auditório 2A, quarto andar.</b></p>
    <p>Traga caderno, lápis e disposição para cinco semanas de muito aprendizado!</p>
   </div>
   <div class="who">
